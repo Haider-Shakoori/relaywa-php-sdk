@@ -38,6 +38,8 @@ composer require "relaywa/sdk:@dev"
 
 Keep the key in a server-side environment variable. Never commit credentials or expose them in browser code.
 
+If pairing stalls or a linked number disconnects, use the [QR code and session troubleshooting guide](https://relaywa.com/blog/whatsapp-api-qr-session-troubleshooting) to interpret session status before restarting or logging out.
+
 ## Quick start (plain PHP)
 
 ```php
